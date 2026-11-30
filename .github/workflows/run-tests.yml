@@ -48,6 +48,10 @@ jobs:
         run: |
           echo "::add-matcher::${{ runner.tool_cache }}/php.json"
 
+      - name: Allow EOL Laravel compatibility dependencies
+        if: ${{ matrix.laravel == '10.*' || matrix.laravel == '11.*' }}
+        run: composer config audit.block-insecure false
+
       - name: Install dependencies
         run: |
           composer require "laravel/framework:${{ matrix.laravel }}" --no-interaction --no-update
