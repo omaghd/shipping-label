@@ -7,6 +7,18 @@
 
 Generate fast, precise PDF shipping labels with a flexbox-inspired layout engine. The package keeps the domain (elements and styling) separate from layout math and rendering, uses readonly value objects, and ships with a TCPDF driver pre-configured for internal fonts.
 
+## Demo
+
+Try the interactive demo at [labels.omaghd.com](https://labels.omaghd.com).
+
+### English label
+
+[![English shipping label](./docs/images/shipping-label-english.png)](https://labels.omaghd.com)
+
+### Arabic label
+
+[![Arabic shipping label](./docs/images/shipping-label-arabic.png)](https://labels.omaghd.com)
+
 ## Installation
 
 You can install the package via composer:
