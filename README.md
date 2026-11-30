@@ -11,13 +11,9 @@ Generate fast, precise PDF shipping labels with a flexbox-inspired layout engine
 
 Try the interactive demo at [labels.omaghd.com](https://labels.omaghd.com).
 
-### English label
-
-[![English shipping label](./docs/images/shipping-label-english.png)](https://labels.omaghd.com)
-
-### Arabic label
-
-[![Arabic shipping label](./docs/images/shipping-label-arabic.png)](https://labels.omaghd.com)
+| English | Arabic |
+|:---:|:---:|
+| <a href="https://labels.omaghd.com"><img src="./docs/images/shipping-label-english.png" alt="English shipping label" width="350"></a> | <a href="https://labels.omaghd.com"><img src="./docs/images/shipping-label-arabic.png" alt="Arabic shipping label" width="350"></a> |
 
 ## Installation
 
